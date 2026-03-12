@@ -132,4 +132,4 @@ suivi d’exécution
 
 audit système.
 
-➡️ Plusieurs loggers pourraient produire des journaux dispersés ou incohérents.
+Plusieurs loggers pourraient produire des journaux dispersés ou incohérents.
