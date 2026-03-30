@@ -1,4 +1,5 @@
 using System;
+//The sun must be uniq
 class Soleil{
     private int temperature = 15000000;
     private static Soleil sun;
